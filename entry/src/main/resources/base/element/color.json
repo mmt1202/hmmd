@@ -1,0 +1,56 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "primary_color",
+      "value": "#964B00"
+    },
+    {
+      "name": "primary_light",
+      "value": "#CD7F32"
+    },
+    {
+      "name": "background",
+      "value": "#F5F0E5"
+    },
+    {
+      "name": "surface",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "surface_variant",
+      "value": "#F8F4EA"
+    },
+    {
+      "name": "on_surface",
+      "value": "#333333"
+    },
+    {
+      "name": "on_surface_variant",
+      "value": "#666666"
+    },
+    {
+      "name": "outline",
+      "value": "#DDDDDD"
+    },
+    {
+      "name": "success",
+      "value": "#389E0D"
+    },
+    {
+      "name": "warning",
+      "value": "#D46B08"
+    },
+    {
+      "name": "error",
+      "value": "#CF1322"
+    },
+    {
+      "name": "info",
+      "value": "#096DD9"
+    }
+  ]
+}

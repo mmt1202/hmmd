@@ -1,0 +1,108 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "location_permission",
+      "value": "location_permission"
+    },
+    {
+      "name": "approximately_location_permission",
+      "value": "approximately_location_permission"
+    },
+    {
+      "name": "app_name",
+      "value": "时空胶囊"
+    },
+    {
+      "name": "tab_map",
+      "value": "地图"
+    },
+    {
+      "name": "tab_explore",
+      "value": "探索"
+    },
+    {
+      "name": "tab_profile",
+      "value": "我的"
+    },
+    {
+      "name": "create_capsule",
+      "value": "创建胶囊"
+    },
+    {
+      "name": "my_capsules",
+      "value": "我的胶囊"
+    },
+    {
+      "name": "unlocked",
+      "value": "已解锁"
+    },
+    {
+      "name": "locked",
+      "value": "待解锁"
+    },
+    {
+      "name": "all_capsules",
+      "value": "全部"
+    },
+    {
+      "name": "loading",
+      "value": "加载中..."
+    },
+    {
+      "name": "load_failed",
+      "value": "加载失败"
+    },
+    {
+      "name": "retry",
+      "value": "重试"
+    },
+    {
+      "name": "empty_data",
+      "value": "暂无内容"
+    },
+    {
+      "name": "location_permission_reason",
+      "value": "需要位置权限来记录胶囊位置和触发地理围栏"
+    },
+    {
+      "name": "step_content",
+      "value": "内容"
+    },
+    {
+      "name": "step_condition",
+      "value": "条件"
+    },
+    {
+      "name": "step_settings",
+      "value": "设置"
+    },
+    {
+      "name": "unlock_capsule",
+      "value": "解锁胶囊"
+    },
+    {
+      "name": "unlocking",
+      "value": "解锁中..."
+    },
+    {
+      "name": "unlock_success",
+      "value": "解锁成功"
+    },
+    {
+      "name": "unlock_failed",
+      "value": "解锁失败"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "时空胶囊"
+    },
+    {
+      "name": "search_placeholder",
+      "value": "搜索胶囊/标签"
+    },
+    {
+      "name": "unlocked_count",
+      "value": "%d个未解锁"
+    },
+    {
+      "name": "create_capsule",
+      "value": "埋藏时空胶囊"
+    },
+    {
+      "name": "step_content",
+      "value": "内容"
+    },
+    {
+      "name": "step_unlock",
+      "value": "解锁"
+    },
+    {
+      "name": "step_advanced",
+      "value": "高级"
+    },
+    {
+      "name": "title_placeholder",
+      "value": "为胶囊取个名字"
+    },
+    {
+      "name": "content_placeholder",
+      "value": "写下你想封存的内容..."
+    },
+    {
+      "name": "public_preview_placeholder",
+      "value": "输入公开预览文本..."
+    },
+    {
+      "name": "save_success",
+      "value": "时空胶囊已埋藏"
+    },
+    {
+      "name": "save_failed",
+      "value": "保存失败，请重试"
+    },
+    {
+      "name": "location_permission_required",
+      "value": "需要位置权限才能使用此功能"
+    }
+  ]
+}
