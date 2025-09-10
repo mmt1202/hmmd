@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "D:/desk/qm/timelock.p12",
+          "storePassword": "0000001862070204B73CB5ADE4831EA7BA54D2298E30641F123A59DCB98CD5126065CBD9DAD4BE6B",
+          "keyAlias": "timelock",
+          "keyPassword": "0000001850D6F0FBC6DCF7FE8E8F57183C7F43C95C6CA1D7471A2D97F02FF1E096764C5D21FFCEED",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/desk/timelockDebug.p7b",
+          "certpath": "D:/desk/timelock.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.0.5(17)",
+        "compatibleSdkVersion": "5.0.5(17)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
